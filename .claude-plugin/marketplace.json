@@ -1,6 +1,10 @@
 {
   "name": "filatov-design",
-  "owner": { "name": "Daniil Filatov", "url": "https://filatov.design" },
+  "description": "filatov.design: tested image prompts, visual collections and Web Systems for Claude, with the art-direction method to use them.",
+  "owner": {
+    "name": "Daniil Filatov",
+    "url": "https://filatov.design"
+  },
   "plugins": [
     {
       "name": "filatov-design",
