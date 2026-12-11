@@ -1,0 +1,12 @@
+{
+  "name": "filatov-design",
+  "interface": { "displayName": "filatov.design" },
+  "plugins": [
+    {
+      "name": "filatov-design",
+      "source": { "source": "local", "path": "./plugins/filatov-design" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Design"
+    }
+  ]
+}

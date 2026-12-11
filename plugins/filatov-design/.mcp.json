@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filatov-design": {
+      "type": "http",
+      "url": "https://mcp.filatov.design/mcp"
+    }
+  }
+}

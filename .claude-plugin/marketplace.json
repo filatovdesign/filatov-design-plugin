@@ -1,0 +1,11 @@
+{
+  "name": "filatov-design",
+  "owner": { "name": "Daniil Filatov", "url": "https://filatov.design" },
+  "plugins": [
+    {
+      "name": "filatov-design",
+      "source": "./plugins/filatov-design",
+      "description": "Tested image prompts, visual collections and Web Systems from filatov.design, with the art-direction method to use them."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "filatov-design",
+  "displayName": "filatov.design",
+  "version": "0.1.0",
+  "description": "Daniil Filatov's art direction in your agent: ~500 tested image prompts in ~50 visual collections and complete websites (Web Systems) that rebuild 1:1. Claude adapts a tested style to your subject instead of writing prompts or sites from scratch.",
+  "author": { "name": "Daniil Filatov", "url": "https://filatov.design" },
+  "homepage": "https://filatov.design",
+  "license": "MIT"
+}
