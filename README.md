@@ -15,7 +15,7 @@ site to your subject and tells you which collection or system the style comes fr
 ## Install
 
 - **Claude (claude.ai, desktop, Cowork):** Customize → Plugins → Add → Add marketplace → `filatovdesign/filatov-design-plugin` → add **filatov.design**, then open its Connectors tab and connect.
-- **Claude Code:** `/plugin install filatov-design --marketplace filatovdesign/filatov-design-plugin`
+- **Claude Code:** `/plugin marketplace add filatovdesign/filatov-design-plugin`, then `/plugin install filatov-design@filatov-design`
 - **ChatGPT / Codex:** `codex plugin marketplace add filatovdesign/filatov-design-plugin`, then restart the ChatGPT desktop app → Plugins → filatov.design → Install.
 
 ## Account
