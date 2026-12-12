@@ -9,5 +9,17 @@
   },
   "homepage": "https://filatov.design",
   "license": "MIT",
-  "privacyPolicyUrl": "https://filatov.design/privacy"
+  "privacyPolicyUrl": "https://filatov.design/privacy",
+  "supportUrl": "https://filatov.design/support",
+  "repository": "https://github.com/filatovdesign/filatov-design-plugin",
+  "documentationUrl": "https://filatov.design/mcp",
+  "termsOfServiceUrl": "https://filatov.design/terms",
+  "keywords": [
+    "image prompts",
+    "art direction",
+    "visual style",
+    "website templates",
+    "design",
+    "landing page"
+  ]
 }
