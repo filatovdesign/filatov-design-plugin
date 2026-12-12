@@ -1,3 +1,5 @@
+> Branch `claude-directory`: the Claude plugin only, followed by the Claude directory. ChatGPT / Codex packages live on `main`.
+
 # filatov.design
 
 Daniil Filatov's art direction inside your agent. The plugin connects Claude (or ChatGPT / Codex) to the
