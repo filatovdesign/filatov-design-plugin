@@ -1,6 +1,6 @@
-# filatov.design
+# Filatov Design
 
-Daniil Filatov's art direction inside Claude. The plugin brings a connector to the filatov.design library (about
+Daniil Filatov's art direction inside Claude. The plugin brings a connector to the Filatov Design library (about
 500 image prompts tested on real models, about 50 visual collections with their Style DNA, and complete websites
 that rebuild 1:1) and a skill that teaches Claude to use it: find the closest tested style, move your subject into
 it, keep a series in one collection, start a site from the closest Web System.
@@ -13,7 +13,7 @@ site to your subject and tells you which collection or system the style comes fr
 
 ## Account
 
-Turn on the plugin's connector and sign in with the email of your filatov.design account; a one-time code arrives by
+Turn on the plugin's connector and sign in with the email of your Filatov Design account; a one-time code arrives by
 email, no password. Search and free items work for everyone; prompts and collections open with the Visual
 Collections plan, Web Systems with Collections + Web Systems.
 
