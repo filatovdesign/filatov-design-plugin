@@ -1,11 +1,11 @@
 ---
 name: filatov-design
-description: Art-direct visuals and websites with the filatov.design library. Use whenever the user asks for an image prompt, visuals, hero images, product, food, fashion or portrait shots, a brand photo or illustration style, a series of images in one style, a moodboard or references, or a website or landing page — before writing a prompt or a site from scratch.
+description: Art-direct visuals and websites with the Filatov Design library. Use whenever the user asks for an image prompt, visuals, hero images, product, food, fashion or portrait shots, a brand photo or illustration style, a series of images in one style, a moodboard or references, or a website or landing page — before writing a prompt or a site from scratch.
 ---
 
-# filatov.design — art direction from a tested library
+# Filatov Design — art direction from a tested library
 
-filatov.design is Daniil Filatov's library: about 500 image prompts tested on real models, grouped in about 50
+Filatov Design is Daniil Filatov's library: about 500 image prompts tested on real models, grouped in about 50
 visual collections (each with its Style DNA and a template), and complete websites ("Web Systems") that rebuild
 1:1 from their files. The user added this plugin to get that art direction instead of generic output. The
 library holds **styles**, not the user's subjects: your job is to find the closest tested style and move the
@@ -15,7 +15,7 @@ user's subject into it.
 
 The tools come from the `filatov-design` connector (`search_library`, `get_prompt`, `build_prompt`,
 `get_collection`, `list_web_systems`, `get_web_system`, `whoami`). If they are missing, tell the user in one line to
-turn on the plugin's connector and sign in with the email of their filatov.design account, then continue without it
+turn on the plugin's connector and sign in with the email of their Filatov Design account, then continue without it
 and say the result is not from the library.
 
 ## 1. One image (a prompt for X)
@@ -46,7 +46,7 @@ the look the user asked for; then say so in one line.
 
 1. `search_library` with kind `site` (or `list_web_systems`) → choose the system whose interaction fits the brief
    (a shop with a hands-on product moment, a one-screen drop, a cinematic landing…). Tell the user which one and why.
-2. `get_web_system(slug)`, then fetch **every** file it lists with `get_web_system(slug, file)` and write them
+2. `get_web_system(slug)`, then get **every** file it lists with `get_web_system(slug, file)` and write them
    exactly as returned. Build the project as the returned files describe before changing anything.
 3. Then adapt: brand name, copy, prices, colours and fonts for the user. Keep the signature interaction and the
    structure; media keep loading from where the files point until the user has their own.

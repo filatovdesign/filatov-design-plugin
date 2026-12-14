@@ -1,6 +1,6 @@
 {
   "name": "filatov-design",
-  "description": "filatov.design: tested image prompts, visual collections and Web Systems for Claude, with the art-direction method to use them.",
+  "description": "Filatov Design: tested image prompts, visual collections and Web Systems for Claude, with the art-direction method to use them.",
   "owner": {
     "name": "Daniil Filatov",
     "url": "https://filatov.design"
@@ -9,7 +9,7 @@
     {
       "name": "filatov-design",
       "source": "./plugins/filatov-design",
-      "description": "Tested image prompts, visual collections and Web Systems from filatov.design, with the art-direction method to use them."
+      "description": "Tested image prompts, visual collections and Web Systems from Filatov Design, with the art-direction method to use them."
     }
   ]
 }
